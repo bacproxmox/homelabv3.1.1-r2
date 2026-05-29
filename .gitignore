@@ -1,0 +1,45 @@
+﻿# >>> homelab sensitive/local ignore >>>
+# Local secrets / env files
+.env
+*.env
+!.env.example
+!*env.example
+secrets/
+homelab-secrets/
+root-homelab-secrets/
+
+# Logs and support bundles
+*.log
+logs/
+homelab-logs/
+homelab-support-*/
+homelab-support-*.tar.gz
+homelab-support-*.tgz
+
+# Backups / exports / encrypted local bundles
+*.bak
+*.backup
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
+*.enc
+
+# VM / disk / ISO images
+*.iso
+*.img
+*.qcow2
+*.vmdk
+*.vdi
+*.raw
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+# <<< homelab sensitive/local ignore <<<
+
